@@ -1,0 +1,12 @@
+[Unit]
+Description=Mihomo user proxy
+# ConditionHost=HOST
+
+[Service]
+Type=exec
+ExecStart=%h/.local/bin/mihomo -d %h/.config/mihomo
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

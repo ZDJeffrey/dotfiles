@@ -1,0 +1,5 @@
+. "$HOME/.config/shell/common.sh"
+
+case $- in
+    *i*) . "$HOME/.config/shell/bash.sh" ;;
+esac

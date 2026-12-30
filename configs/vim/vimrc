@@ -1,0 +1,13 @@
+set nocompatible
+syntax enable
+filetype plugin indent on
+
+set number mouse=a scrolloff=4
+set incsearch hlsearch ignorecase smartcase
+set autoindent expandtab shiftwidth=4 softtabstop=-1
+
+augroup file_indent
+    autocmd!
+    autocmd FileType sh,zsh,json,yaml setlocal shiftwidth=2
+    autocmd FileType make setlocal noexpandtab tabstop=8 shiftwidth=8
+augroup END

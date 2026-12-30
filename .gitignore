@@ -1,0 +1,3 @@
+configs/shell/local.sh
+*.swp
+.DS_Store

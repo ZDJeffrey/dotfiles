@@ -1,0 +1,12 @@
+# Keep host-specific settings here. Never store credentials in this file.
+# On shared home directories, scope the proxy to its host.
+# if [ "$(hostname -s)" = "HOST" ]; then
+#     export no_proxy="localhost,127.0.0.1,::1,10.0.0.0/8"
+#     proxy
+# fi
+
+# export PIP_INDEX_URL=https://mirrors.ustc.edu.cn/pypi/simple/
+# export UV_PREVIEW_FEATURES=proxy-index
+# export UV_PROXY_INDEX=ustc=https://mirrors.ustc.edu.cn/pypi/simple/
+# export UV_PROXY_INDEX_USTC_PROXY_FOR=https://pypi.org/simple/
+# export UV_PROXY_INDEX_USTC_ARTIFACT_BASE_URL=https://mirrors.ustc.edu.cn/pypi/packages/
